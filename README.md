@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🟦 THANAPACH
+# 🟦 PACHARA
 
 ### 🤖 Robotics & Automation Engineer
 
